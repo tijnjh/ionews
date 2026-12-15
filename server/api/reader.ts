@@ -45,7 +45,9 @@ export default defineEventHandler(async (event) => {
     return
   }
 
-  const response = await fetch(url)
+  const response = await fetch(url, {
+    headers: { 'user-agent': 'ionews (+https://ionews.tijn.dev)' },
+  })
   const rawHtmlString = await response.text()
   const { document } = parseHTML(rawHtmlString)
   try {
