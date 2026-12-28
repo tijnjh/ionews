@@ -9,6 +9,7 @@ export interface Story {
   type: 'link'
   url: string
   domain: string
+  content?: string
   comments: Comment[]
 }
 
