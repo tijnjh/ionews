@@ -8,3 +8,6 @@ minimumReleaseAgeExclude:
 shellEmulator: true
 
 trustPolicy: no-downgrade
+# eslint-plugin-format pins oxfmt ^0.35.0, which pins the vulnerable tinypool 2.1.0
+overrides:
+  tinypool@<2.1.2: ^2.1.2
